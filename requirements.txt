@@ -1,0 +1,11 @@
+# Exact numerical versions used to generate the canonical cached windows.
+# Changing these can change the CWT representation and invalidate the
+# dataset hash even when the raw archives are identical.
+torch==2.11.0
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.3
+PyWavelets==1.8.0
+matplotlib>=3.7
+Pillow>=10.0

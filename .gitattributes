@@ -1,0 +1,8 @@
+*.csv text eol=lf
+*.json text eol=lf
+*.npz binary
+*.pt binary
+*.pth binary
+*.ckpt binary
+*.onnx binary
+*.safetensors binary

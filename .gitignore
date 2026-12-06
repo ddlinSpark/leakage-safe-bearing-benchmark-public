@@ -1,0 +1,68 @@
+# Project documentation policy: one GitHub Markdown document only.
+*.md
+!/README.md
+
+# Experimental data and outputs are generated locally.
+/data/
+/results/
+/reports/
+/splits/
+/PUBLIC_RELEASE.json
+
+# Removed documentation and generated presentation artifacts.
+/docs/
+/figures/
+/artifacts/
+/results_public_reproduction/
+*.pdf
+*.docx
+
+# Model weights and temporary training outputs.
+checkpoints/
+weights/
+outputs/
+tmp/
+temp/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.log
+
+# Python, test, lint, and environment caches.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+
+# Notebook and editor files.
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local secrets.
+.env
+.env.*
+*.key
+*.pem
+!.env.example
+
+# Generated figure binaries under retained data directories.
+/results/**/*.png
+/results/**/*.pdf
